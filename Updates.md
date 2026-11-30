@@ -6,7 +6,9 @@
 <!-- []() (*source: x, 2026*) -->
 
 ## Updates: 30.11.2026
-1. The [Deep Learning Frameworks for ArcGIS Pro](https://github.com/Esri/deep-learning-frameworks) will be updated for version 3.8 by tomorrow, **1 Dec. 2026**.
+1. *Relevant to GeoAI overall*, NASA had a consultation on the *Decadal Survey* as part of a National Academy of Science meeting on 19 Nov. 2026: https://vimeo.com/event/6343732.
+2. From the news: [**BlackSky Acquires Data Science Firm EpochGeo**](https://payloadspace.com/blacksky-acquires-data-science-firm-epochgeo/) (*source: Payload Space, 2026*).
+3. The [Deep Learning Frameworks for ArcGIS Pro](https://github.com/Esri/deep-learning-frameworks) will be updated for version 3.8 by tomorrow, **1 Dec. 2026**.
 
 <img width="641" height="408" alt="image" src="https://github.com/user-attachments/assets/9e6910af-1ce2-4632-ae35-1dd2a8c0dcf4" />
 
