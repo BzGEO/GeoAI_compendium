@@ -5,6 +5,11 @@
 
 <!-- []() (*source: x, 2026*) -->
 
+## Updates: 01.12.2026
+1. Today, Esri hosted a webinar on **AI-Assisted Coding in ArcGIS: Building Tools and Applications with Third-Party LLMs**. For details, see: https://community.esri.com/en/discussion/1721572/december-2026-ai-assisted-coding-in-arcgis-building-tools-and-applications-with-third-party-llms.
+
+<img width="880" height="457" alt="Screenshot 2026-12-01 120029" src="https://github.com/user-attachments/assets/09e36c57-83b5-421c-88cb-f3358cb7deec" />
+
 ## Updates: 30.11.2026
 1. *Relevant to GeoAI overall*, NASA had a consultation on the most recent *Decadal Survey* as part of a [***National Academies of Sciences, Engineering, and Medicine***](https://irish1card.nd.edu/your-id-card/spouses-2/) meeting on **19 Nov. 2026**: https://vimeo.com/event/6343732. Also see more information on the **2028 Earth Science Decadal Survey** at: https://science.nasa.gov/earth-science/decadal-survey-2028/.
 2. From the news: [**BlackSky Acquires Data Science Firm EpochGeo**](https://payloadspace.com/blacksky-acquires-data-science-firm-epochgeo/) (*source: Payload Space, 2026*).
