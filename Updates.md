@@ -6,7 +6,8 @@
 <!-- []() (*source: x, 2026*) -->
 
 ## Updates: 01.12.2026
-1. Today, Esri hosted a webinar on **AI-Assisted Coding in ArcGIS: Building Tools and Applications with Third-Party LLMs**. For details, see: https://community.esri.com/en/discussion/1721572/december-2026-ai-assisted-coding-in-arcgis-building-tools-and-applications-with-third-party-llms.
+1. **Update**: The installer for the **Deep Learning Framework** for ArcGIS Pro version 3.8 is now available on GitHub: https://github.com/Esri/deep-learning-frameworks.
+2. Today, Esri hosted a webinar on **AI-Assisted Coding in ArcGIS: Building Tools and Applications with Third-Party LLMs**. For details, see: https://community.esri.com/en/discussion/1721572/december-2026-ai-assisted-coding-in-arcgis-building-tools-and-applications-with-third-party-llms.
 
 <img width="880" height="457" alt="Screenshot 2026-12-01 120029" src="https://github.com/user-attachments/assets/09e36c57-83b5-421c-88cb-f3358cb7deec" />
 
