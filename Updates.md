@@ -6,7 +6,7 @@
 <!-- []() (*source: x, 2026*) -->
 
 ## Updates: 30.11.2026
-1. *Relevant to GeoAI overall*, NASA had a consultation on the *Decadal Survey* as part of a [***National Academies of Sciences, Engineering, and Medicine***](https://irish1card.nd.edu/your-id-card/spouses-2/) meeting on **19 Nov. 2026**: https://vimeo.com/event/6343732.
+1. *Relevant to GeoAI overall*, NASA had a consultation on the most recent *Decadal Survey* as part of a [***National Academies of Sciences, Engineering, and Medicine***](https://irish1card.nd.edu/your-id-card/spouses-2/) meeting on **19 Nov. 2026**: https://vimeo.com/event/6343732. Also see more information on the **2028 Earth Science Decadal Survey** at: https://science.nasa.gov/earth-science/decadal-survey-2028/.
 2. From the news: [**BlackSky Acquires Data Science Firm EpochGeo**](https://payloadspace.com/blacksky-acquires-data-science-firm-epochgeo/) (*source: Payload Space, 2026*).
 3. Here's [list](https://marketplace.nvidia.com/en-us/products/rtx-spark/?locale=en-us&productLine=rtx-spark&page=1&limit=45) of 35 [**NVIDIA RTX Spark**](https://www.nvidia.com/en-us/products/workstations/dgx-spark/?ncid=pa-srch-goog-630557&gad_source=1&gad_campaignid=24544493943&gbraid=0AAAAAD4XAoFraYjPibz1uxmjkKvZfglyy&gclid=Cj0KCQiA2rTYBhDKARIsAG12UamjPE5HYhXaeIekm-QY7Yj3wQm4ZTDsu_NsjmDKvRadx68rQVVctcoaAlOBEALw_wcB) desktops and laptops which are available.
 4. The [Deep Learning Frameworks for ArcGIS Pro](https://github.com/Esri/deep-learning-frameworks) will be updated for version 3.8 by tomorrow, **1 Dec. 2026**.
