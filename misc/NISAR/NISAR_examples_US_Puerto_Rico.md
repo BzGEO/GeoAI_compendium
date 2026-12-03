@@ -2,7 +2,7 @@
 # Puerto Rico
 
 ## Description
-* The following dual polarization imagery are from NISAR's ascending orbit.
+* The following dual polarization imagery are from NISAR's *descending* orbit.
 * The data shown are from the frequency B data, with an original spatial resolution of 80m (compared to the 10m frequency A data).
 * The RGB composition is as follows:
   * **Band 1** (red): HH-HH (*"covariance between HH and HH"*)
