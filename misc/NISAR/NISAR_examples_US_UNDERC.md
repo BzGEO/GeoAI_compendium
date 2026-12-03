@@ -1,4 +1,5 @@
-# NISAR example data over the University of Notre Dame Environmental Research Center (UNDERC)
+# Example NISAR visualizations:
+# University of Notre Dame Environmental Research Center (UNDERC)
 
 ## False color SAR composite (28.08.2026)
 
