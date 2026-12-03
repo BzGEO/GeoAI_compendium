@@ -5,9 +5,9 @@
 * The following dual polarization imagery are from NISAR's ascending orbit.
 * The data shown are from the frequency B data, with an original spatial resolution of 80m (compared to the 10m frequency A data).
 * The RGB composition is as follows:
-  * Band 1 (red): HH-HH (*"covariance between HH and HH"*)
-  * Band 2 (green): HV-HV (*"covariance between HV and HV"*)
-  * Band 3 (blue): HH-HH divided by HV-HV
+  * **Band 1** (red): HH-HH (*"covariance between HH and HH"*)
+  * **Band 2** (green): HV-HV (*"covariance between HV and HV"*)
+  * **Band 3** (blue): HH-HH divided by HV-HV
 
 ##  17 June 2026
 
