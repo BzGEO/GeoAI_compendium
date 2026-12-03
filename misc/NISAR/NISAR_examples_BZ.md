@@ -13,7 +13,7 @@
 
 
 
-## False color SAR composite (19 Nov. 2026)
+## False color SAR composite (1 Dec. 2026)
 
 
 
