@@ -5,6 +5,9 @@
 
 <!-- []() (*source: x, 2026*) -->
 
+## Updates: 09.12.2026
+1. From NPR: ["***What do we lose when AI does science for us?***"](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt) (*source: NPR Short Wave, 2026*) 
+
 ## Updates: 01.12.2026
 1. **Update** 📢: The installer for the **Deep Learning Frameworks** for ArcGIS Pro version 3.8 is *now available* on GitHub: https://github.com/Esri/deep-learning-frameworks.
 2. Today, Esri hosted a webinar on **AI-Assisted Coding in ArcGIS: Building Tools and Applications with Third-Party LLMs**. For details, see: https://community.esri.com/en/discussion/1721572/december-2026-ai-assisted-coding-in-arcgis-building-tools-and-applications-with-third-party-llms.
