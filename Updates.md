@@ -5,6 +5,9 @@
 
 <!-- []() (*source: x, 2026*) -->
 
+## Updates: 12.12.2026
+1. Upcoming, on 15 Dec. 2026: [**Models, Tools, and Advanced Analytics: Deep Learning, Imagery, and Analysis at Scale**](https://www.esri.com/en-us/webinars/industry/science/ai-geospatial-workflows-earth-sciences/deep-learning-imagery-analysis-at-scale).
+
 ## Updates: 09.12.2026
 1. From NPR: ["***What do we lose when AI does science for us?***"](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt) (*source: NPR Short Wave, 2026*) 
 
