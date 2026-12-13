@@ -12,7 +12,7 @@
 
 ## Updates: 09.12.2026
 1. From NPR: ["***What do we lose when AI does science for us?***"](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt) (*source: NPR Short Wave, 2026*)
-2. *Today* at the [**AGU 2026**](https://www.agu.org/annual-meeting) fall meeting, I delivered a presentation on [**Benchmarking Earth Observation Foundational Models: Lessons learned comparing their Downstream Land Cover Outputs**](https://bit.ly/Cherrington_AGU_2026) during the *ED34A - Frontiers of Geo AI & Capacity Building III* session.
+2. *Today* at the [**AGU 2026**](https://www.agu.org/annual-meeting) fall meeting, I delivered a presentation on [**Benchmarking Earth Observation Foundational Models: Lessons learned comparing their Downstream Land Cover Outputs**](https://bit.ly/Cherrington_AGU_2026) during the *ED34A - Frontiers of Geo AI & Capacity Building III* session. Overall, it seemed that many of the AGU talks focused on geospatial AI.
 
 <img width="1934" height="1102" alt="image" src="https://github.com/user-attachments/assets/1c1a3697-6d69-44b9-b5e8-59b47ff89f37" />
 
