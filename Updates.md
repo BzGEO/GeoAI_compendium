@@ -9,7 +9,10 @@
 1. Upcoming, from Esri on 15 Dec. 2026: [**Models, Tools, and Advanced Analytics: Deep Learning, Imagery, and Analysis at Scale**](https://www.esri.com/en-us/webinars/industry/science/ai-geospatial-workflows-earth-sciences/deep-learning-imagery-analysis-at-scale).
 
 ## Updates: 09.12.2026
-1. From NPR: ["***What do we lose when AI does science for us?***"](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt) (*source: NPR Short Wave, 2026*) 
+1. From NPR: ["***What do we lose when AI does science for us?***"](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt) (*source: NPR Short Wave, 2026*)
+2. *Today* at the [**AGU 2026**](https://www.agu.org/annual-meeting) fall meeting, I delivered a presentation on [**Benchmarking Earth Observation Foundational Models: Lessons learned comparing their Downstream Land Cover Outputs**](https://bit.ly/Cherrington_AGU_2026) during the *ED34A - Frontiers of Geo AI & Capacity Building III* session.
+
+<img width="1934" height="1102" alt="image" src="https://github.com/user-attachments/assets/1c1a3697-6d69-44b9-b5e8-59b47ff89f37" />
 
 ## Updates: 01.12.2026
 1. **Update** 📢: The installer for the **Deep Learning Frameworks** for ArcGIS Pro version 3.8 is *now available* on GitHub: https://github.com/Esri/deep-learning-frameworks.
