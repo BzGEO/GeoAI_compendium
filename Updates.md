@@ -8,6 +8,8 @@
 ## Updates: 12.12.2026
 1. Upcoming, from Esri on 15 Dec. 2026: [**Models, Tools, and Advanced Analytics: Deep Learning, Imagery, and Analysis at Scale**](https://www.esri.com/en-us/webinars/industry/science/ai-geospatial-workflows-earth-sciences/deep-learning-imagery-analysis-at-scale).
 
+<img width="2724" height="1154" alt="image" src="https://github.com/user-attachments/assets/97ed375e-13d7-41bd-9778-746055138436" />
+
 ## Updates: 09.12.2026
 1. From NPR: ["***What do we lose when AI does science for us?***"](https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt) (*source: NPR Short Wave, 2026*)
 2. *Today* at the [**AGU 2026**](https://www.agu.org/annual-meeting) fall meeting, I delivered a presentation on [**Benchmarking Earth Observation Foundational Models: Lessons learned comparing their Downstream Land Cover Outputs**](https://bit.ly/Cherrington_AGU_2026) during the *ED34A - Frontiers of Geo AI & Capacity Building III* session.
