@@ -5,6 +5,9 @@
 
 <!-- []() (*source: x, 2026*) -->
 
+## Updates: 16.12.2026
+1. On AI hype: [**Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have “Grabbed” the Tech and Warped It to Their Own Purposes**](https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman) (*source: Futurism, 2026*).
+
 ## Updates: 12.12.2026
 1. Upcoming, from Esri on 15 Dec. 2026: [**Models, Tools, and Advanced Analytics: Deep Learning, Imagery, and Analysis at Scale**](https://www.esri.com/en-us/webinars/industry/science/ai-geospatial-workflows-earth-sciences/deep-learning-imagery-analysis-at-scale).
 
