@@ -7,6 +7,7 @@
 
 ## Updates: 16.12.2026
 1. On AI hype: [**Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have “Grabbed” the Tech and Warped It to Their Own Purposes**](https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman) (*source: Futurism, 2026*).
+2. On the current computer RAM scarcity crisis (i.e., *RAMmageddon*): [**Why Gamers Are Beefing With AI**](https://music.amazon.com/podcasts/92d9d4ac-67a3-4eed-b10a-fb45d45b1ef2/episodes/e2c934a2-a63a-453e-892e-7d4dbb02afc1/CLOSE-ALL-TABSNVIDIA-AND-RAMAGEDDON-WHY-GAMERS-ARE-BEEFING-WITH-AI) (*source: Close All Tabs podcast, 2026*).
 
 ## Updates: 12.12.2026
 1. Upcoming, from Esri on 15 Dec. 2026: [**Models, Tools, and Advanced Analytics: Deep Learning, Imagery, and Analysis at Scale**](https://www.esri.com/en-us/webinars/industry/science/ai-geospatial-workflows-earth-sciences/deep-learning-imagery-analysis-at-scale).
