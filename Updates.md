@@ -6,7 +6,7 @@
 <!-- []() (*source: x, 2026*) -->
 
 ## Updates: 20.12.2026
-1. On AGI: [**What is the singularity? AI leaders say it may have already begun**](https://www.yahoo.com/news/politics/articles/singularity-ai-leaders-singularity-may-110000692.html?link_source=ta_first_comment&taid=6b26aa0c126ff30001f0c274&utm_campaign=trueanthem&utm_medium=social&utm_source=facebook&fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZA80MDk5NjI2MjMwODU2MDkAAR9p_K6SQYVE9hLRGcjEFMPLkicVy0TchdVCGaZTU0CQJm9-cLxoY2AHCRxrBw_aem_Gml7W3ici09X1Rz-IlOLSg&guccounter=2) (*source: Los Angeles Times, 2026*).
+1. On AGI + AI hype: [**What is the singularity? AI leaders say it may have already begun**](https://www.yahoo.com/news/politics/articles/singularity-ai-leaders-singularity-may-110000692.html) (*source: Los Angeles Times, 2026*).
 
 ## Updates: 16.12.2026
 1. On AI hype: [**Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have “Grabbed” the Tech and Warped It to Their Own Purposes**](https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman) (*source: Futurism, 2026*).
