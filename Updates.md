@@ -6,7 +6,7 @@
 <!-- []() (*source: x, 2026*) -->
 
 ## Updates: 24.12.2026
-1. Here is a recently released 68 pp. report from the IUGS Commission on Geoethics, on the use of AI in the geosciences: [Responsible communication of openness in geoscience AI: definitions, framework and recommendations](https://www.geoethics.org/openness-in-geoscience-ai)
+1. Here is a recently released 68 pp. report from the IUGS Commission on Geoethics, on the use of AI in the geosciences: [**Responsible communication of openness in geoscience AI: definitions, framework and recommendations**](https://www.geoethics.org/openness-in-geoscience-ai)
 2. The following is over 6 months old and behind a paywall, but it looks like a worthwhile read regarding **AI hype**: [**No, Artificial Intelligence Is Not Conscious. Taken to its logical conclusion, this line of thinking is absurd—and damning.**](https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/) (*source: The Atlantic, 2026*).
 
 ## Updates: 20.12.2026
