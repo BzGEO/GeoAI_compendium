@@ -6,7 +6,8 @@
 <!-- []() (*source: x, 2026*) -->
 
 ## Updates: 24.12.2026
-1. The following is over 6 months old and behind a paywall, but it looks like a worthwhile read regarding AI hype: [](https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/) (*source: The Atlantic, 2026*).
+1. The following is over 6 months old and behind a paywall, but it looks like a worthwhile read regarding AI hype: [No, Artificial Intelligence Is Not Conscious.
+Taken to its logical conclusion, this line of thinking is absurd—and damning.](https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/) (*source: The Atlantic, 2026*).
 
 ## Updates: 20.12.2026
 1. On AGI + AI hype: [**What is the singularity? AI leaders say it may have already begun**](https://www.yahoo.com/news/politics/articles/singularity-ai-leaders-singularity-may-110000692.html) (*source: Los Angeles Times, 2026*). 
