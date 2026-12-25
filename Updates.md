@@ -9,7 +9,7 @@
 1. Here is a recently released 68 pp. report from the Commission on Geoethics of the *International Union of Geological Sciences* (IUGS), on the use of AI in the geosciences: [**Responsible communication of openness in geoscience AI: definitions, framework and recommendations**](https://www.geoethics.org/openness-in-geoscience-ai).
 2. The following is over 6 months old and behind a paywall, but it looks like a worthwhile read regarding **AI hype**: [**No, Artificial Intelligence Is Not Conscious. Taken to its logical conclusion, this line of thinking is absurd—and damning**](https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/) (*source: The Atlantic, 2026*).
 3. In a similar vein to the preceding link: [**AI can seem deeply human. Is it cosplay or consciousnes?**](https://music.amazon.com/podcasts/13d32dc4-e2c1-4195-93a1-565e7985fc28/episodes/272f6914-64a6-4212-b5d3-d70ae83dfba5/CONSIDER-THIS-FROM-NPRAI-CAN-SEEM-DEEPLY-HUMAN-IS-IT-COSPLAY-OR-CONSCIOUSNES) (*source: NPR Consider This, 2026*).
-4. On the perception of AI chat bots: [**Gen Z’s love affair with AI is hitting a wall**](https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/amp/) (*source: The Hill, 2026*).
+4. On the perception of AI chatbots: [**Gen Z’s love affair with AI is hitting a wall**](https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/amp/) (*source: The Hill, 2026*).
 
 ## Updates: 20.12.2026
 1. On AGI + AI hype: [**What is the singularity? AI leaders say it may have already begun**](https://www.yahoo.com/news/politics/articles/singularity-ai-leaders-singularity-may-110000692.html) (*source: The Los Angeles Times, 2026*). 
