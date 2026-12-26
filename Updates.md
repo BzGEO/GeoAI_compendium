@@ -6,7 +6,7 @@
 <!-- []() (*source: x, 2026*) -->
 
 ## Updates: 26.12.2026
-1. On navigating too much AI in science: [**Point of View: What young scientists need in an age of unimaginable technology**](https://elifesciences.org/articles/113938) (*source: eLife, 2026*).
+1. On navigating too much AI in science: [**Point of View: What young scientists need in an age of unimaginable technology**](https://elifesciences.org/articles/113938) (*source: eLife magazine, 2026*).
 
 ## Updates: 24.12.2026
 1. Here is a recently released 68 pp. report from the Commission on Geoethics of the *International Union of Geological Sciences* (IUGS), on the use of AI in the geosciences: [**Responsible communication of openness in geoscience AI: definitions, framework and recommendations**](https://www.geoethics.org/openness-in-geoscience-ai).
