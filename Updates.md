@@ -5,6 +5,9 @@
 
 <!-- []() (*source: x, 2026*) -->
 
+## Updates: 27.12.2026
+1. [](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (*source: x, 2026*)
+
 ## Updates: 26.12.2026
 1. On navigating too much AI in science: [**Point of View: What young scientists need in an age of unimaginable technology**](https://elifesciences.org/articles/113938) (*source: eLife magazine, 2026*).
 
