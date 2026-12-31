@@ -9,7 +9,7 @@
 -->
 
 ## Updates: 30.12.2026
-1. On AI in general: [**Nobody asked for this AI future. Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash**](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) (*source: Silver Bulletin, 2026*)
+1. On AI in general: [**Nobody asked for this AI future. Few people outside the bubble want the world the AI labs are promising, even if everything goes right.**](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) (*source: Silver Bulletin, 2026*)
 
 ## Updates: 27.12.2026
 1. On AI: [**If AI is so good, why is no one using it?**](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (*source: The Guardian, 2026*).
