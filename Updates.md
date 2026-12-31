@@ -3,10 +3,13 @@
 
 **About**: This file is intended to provide updates *and news* related to the main items presented in the GeoAI Compendium's [Readme](https://github.com/BzGEO/Geo_AI_compendium/blob/main/README.md), which contains an extensive collection of links to different GeoAI / GeoML resources. (*In case you're wondering, dates are formatted as* ***DD.MM.YYYY.***)
 
-<!-- []() (*source: x, 2026*) -->
+<!-- 
+[]() 
+(*source: x, 2026*)
+-->
 
 ## Updates: 30.12.2026
-1. On AI in general: [](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
+1. On AI in general: [](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) (*source: x, 2026*)
 
 ## Updates: 27.12.2026
 1. On AI: [**If AI is so good, why is no one using it?**](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (*source: The Guardian, 2026*).
