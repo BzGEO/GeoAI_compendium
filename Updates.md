@@ -6,7 +6,7 @@
 <!-- []() (*source: x, 2026*) -->
 
 ## Updates: 30.12.2026
-1. [](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
+1. On AI in general: [](https://www.natesilver.net/p/nobody-asked-for-this-ai-future)
 
 ## Updates: 27.12.2026
 1. On AI: [**If AI is so good, why is no one using it?**](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (*source: The Guardian, 2026*).
