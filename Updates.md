@@ -12,7 +12,7 @@
 1. On AI in general: [**Nobody asked for this AI future. Few people outside the bubble want the world the AI labs are promising, even if everything goes right.**](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) (*source: Silver Bulletin, 2026*).
 
 ## Updates: 27.12.2026
-1. On AI: [**If AI is so good, why is no one using it?**](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (*source: The Guardian, 2026*).
+1. On AI in general: [**If AI is so good, why is no one using it?**](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) (*source: The Guardian, 2026*).
 
 ## Updates: 26.12.2026
 1. On navigating too much AI in science: [**Point of View: What young scientists need in an age of unimaginable technology**](https://elifesciences.org/articles/113938) (*source: eLife magazine, 2026*).
