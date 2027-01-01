@@ -9,11 +9,9 @@
 -->
 
 <!--
-
 ## Updates: 01.01.2027
 1. On AI in general: [**AI was one of the biggest news topics of 2026. What can we expect in 2027?**](https://www.npr.org/2026/12/31/nx-s1-6096468/ai-was-one-of-the-biggest-news-topics-of-2026-what-can-we-expect-in-2027) 
 (*source: NPR All Things Considered, 2026*)
-
 -->
 
 ## Updates: 30.12.2026
