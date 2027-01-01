@@ -8,6 +8,14 @@
 (*source: x, 2026*)
 -->
 
+<!--
+
+## Updates: 01.01.2027
+1. On AI in general: [**AI was one of the biggest news topics of 2026. What can we expect in 2027?**](https://www.npr.org/2026/12/31/nx-s1-6096468/ai-was-one-of-the-biggest-news-topics-of-2026-what-can-we-expect-in-2027) 
+(*source: NPR All Things Considered, 2026*)
+
+-->
+
 ## Updates: 30.12.2026
 1. On AI in general: [**Nobody asked for this AI future. Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.**](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) (*source: Silver Bulletin, 2026*).
 
